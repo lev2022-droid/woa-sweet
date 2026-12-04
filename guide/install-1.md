@@ -113,13 +113,6 @@ quit
 ```
 > Ignore "Information: You may need to update /etc/fstab."
 
-##### Fixing the GPT backup
-> CRITICAL — without this, Windows setup may wipe the partition table.
->
-> Note: TWRP for sweet has **no** `fixgpt` command — do it directly with sgdisk (this is exactly what fixgpt does: move the backup GPT header to the true end of the disk)
-```cmd
-sgdisk -e /dev/block/sda
-```
 
 ##### Formatting data
 Format all data in TWRP, or Android will not boot.

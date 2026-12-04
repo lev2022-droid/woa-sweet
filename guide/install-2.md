@@ -19,7 +19,7 @@
 > Do NOT unplug the phone during apply. The process takes 10–30 minutes depending on USB speed.
 
 > [!IMPORTANT]
->  Enable `testsigning` in the phone's BCD — the battery fuel-gauge driver needs it. Without it you get a tray icon but a frozen percentage.
+>  Enable `testsigning` in the phone' .
 
 ##### Booting the twrp 
 ```cmd
@@ -27,14 +27,12 @@ adb reboot bootloader
 
 fastboot boot twrp.img
 ```
-
-##### run the command the twrp
+##### Run the command the twrp
 ```cmd
+
 adb shell "setprop sys.usb.config ums"
 ```
 ```
-> boot to twrp.
-
 ##### Assigning drive letters
 > Open an **elevated** CMD and run diskpart
 ```cmd

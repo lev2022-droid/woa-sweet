@@ -21,16 +21,19 @@
 > [!IMPORTANT]
 >  Enable `testsigning` in the phone's BCD — the battery fuel-gauge driver needs it. Without it you get a tray icon but a frozen percentage.
 
-##### Booting the UEFI with mass storage
+##### Booting the twrp 
 ```cmd
 adb reboot bootloader
 
-fastboot boot boot-sweet.img
-
-adb shell "setprop sys.usb.config ums"
-
+fastboot boot twrp.img
 ```
-> In the SimpleInit menu (USB mouse!), enable **USB Mass Storage**, then plug the phone into the PC.
+
+##### run the command the twrp
+```cmd
+adb shell "setprop sys.usb.config ums"
+```
+```
+> boot to twrp.
 
 ##### Assigning drive letters
 > Open an **elevated** CMD and run diskpart
